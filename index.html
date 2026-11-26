@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio de Máximo Fontana, desarrollador de software junior orientado al backend. Proyectos en Java, Spring Boot y PHP.">
+  <meta name="theme-color" content="#f7f7fb">
+  <title>Máximo Fontana · Desarrollador de software</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://maximof503.github.io/">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="top shell">
+    <a class="identity" href="#inicio"><span class="mark" aria-hidden="true">MF</span> Máximo Fontana</a>
+    <nav aria-label="Principal">
+      <a href="#proyectos">Proyectos</a>
+      <a href="#perfil">Perfil</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+  <main id="contenido">
+    <section id="inicio" class="hero shell" aria-labelledby="nombre">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Desarrollador de software junior</p>
+        <h1 id="nombre">Máximo<br>Fontana<span>.</span></h1>
+        <p class="intro">Construyo aplicaciones web con foco en backend. Trabajo con Java y PHP, desde la API y la base de datos hasta las pruebas.</p>
+        <div class="actions">
+          <a class="button primary" href="#proyectos">Ver proyectos</a>
+          <a class="button secondary" href="assets/Maximo_Fontana_CV.pdf">Ver CV <span aria-hidden="true">· PDF</span></a>
+        </div>
+      </div>
+      <div class="feature">
+        <div class="feature-top"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>LoteSeguro</span></div>
+        <img src="assets/loteseguro.webp" width="1280" height="800" alt="Portada de LoteSeguro con una fotografía de Mendoza">
+        <a class="feature-link" href="#loteseguro">LoteSeguro <span>Datos simulados</span></a>
+      </div>
+    </section>
+
+    <section id="proyectos" class="shell projects" aria-labelledby="proyectos-titulo">
+      <div class="section-head">
+        <h2 id="proyectos-titulo">Proyectos</h2>
+      </div>
+      <div class="project-grid">
+        <article id="loteseguro" class="project">
+          <a class="shot shot-lotes" href="assets/loteseguro.webp" aria-label="Ver captura de LoteSeguro en tamaño completo">
+            <img src="assets/loteseguro.webp" width="1280" height="800" alt="Portada de la aplicación de consulta catastral LoteSeguro" loading="lazy">
+          </a>
+          <div class="project-body">
+            <p class="category">Aplicación catastral · En equipo</p><p class="capture-note">Captura con datos simulados</p>
+            <h3>LoteSeguro</h3>
+            <p>Consulta de parcelas en mapa. Trabajé en el backend dentro de un equipo de tres desarrolladores.</p>
+            <ul class="tags" aria-label="Tecnologías"><li>Java</li><li>Spring Boot</li><li>MySQL</li></ul>
+            <details>
+              <summary>Mi aporte</summary>
+              <p>Contribuí a la API REST pública y a los permisos por rol. Corregí referencias a parcelas duplicadas que afectaban consultas guardadas e informes. El cambio incluye pruebas de integración.</p><p class="demo-note">Foto de portada de <a href="https://commons.wikimedia.org/wiki/File:A_typical_view_of_Mendoza_City_full_of_trees_and_big_mountains..jpg">Itsmemarttin</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. La captura muestra la foto recortada y con el degradado del sitio original.</p>
+              
+            </details>
+            <div class="project-links">
+              <a href="https://github.com/MaxiMOF503/lotes-back">Repositorio backend</a>
+              <a href="https://github.com/MaxiMOF503/lotes-back/pull/52">Ver aporte</a>
+              <a href="assets/loteseguro-consulta.webp">Consulta simulada</a>
+            </div>
+          </div>
+        </article>
+
+        <article id="aquelarre" class="project">
+          <a class="shot shot-aquel" href="assets/aquelarre.webp" aria-label="Ver captura de Aquelarre en tamaño completo">
+            <img src="assets/aquelarre.webp" width="1280" height="800" alt="Pantalla de Aquelarre en una demostración local con datos ficticios" loading="lazy">
+          </a>
+          <div class="project-body">
+            <p class="category">Punto de venta · Inventario</p><p class="capture-note">Demo con datos ficticios</p>
+            <h3>Aquelarre</h3>
+            <p>Sistema web para registrar ventas y devoluciones, gestionar inventario y conciliar turnos de caja.</p>
+            <ul class="tags" aria-label="Tecnologías"><li>PHP</li><li>MariaDB</li><li>SQL</li></ul>
+            <details>
+              <summary>Cómo funciona</summary>
+              <p>El sistema calcula los importes en el servidor y conserva la venta original cuando se reintenta una misma solicitud. Incluye pruebas de integración para operaciones simultáneas sobre la última unidad de stock.</p>
+            </details>
+            <div class="project-links"><a href="assets/aquelarre.webp">Ver captura de la demo</a></div>
+          </div>
+        </article>
+
+        <article id="techsolutions" class="project">
+          <a class="shot shot-tech" href="assets/techsolutions.webp" aria-label="Ver captura de TechSolutions en tamaño completo">
+            <img src="assets/techsolutions.webp" width="1280" height="800" alt="Página de inicio del sitio TechSolutions" loading="lazy">
+          </a>
+          <div class="project-body">
+            <p class="category">Sitio web · Prácticas</p><p class="capture-note">Captura del sitio original</p>
+            <h3>TechSolutions</h3>
+            <p>Sitio con navegación entre productos, servicios y contacto. Un proyecto centrado en la presentación web.</p>
+            <ul class="tags" aria-label="Tecnologías"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <details>
+              <summary>Qué muestra el sitio</summary>
+              <p>La portada presenta la propuesta, conecta con el catálogo y dirige al visitante a las secciones de servicios y contacto.</p>
+            </details>
+            <div class="project-links">
+              <a href="https://maximof503.github.io/TechSolutions/">Ver el sitio</a>
+              <a href="https://github.com/MaxiMOF503/TechSolutions">Código</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="perfil" class="shell profile" aria-labelledby="perfil-titulo">
+      <div>
+        <h2 id="perfil-titulo">Perfil</h2>
+        <p>Me interesa el desarrollo backend y la lógica detrás de aplicaciones que gestionan operaciones concretas, desde una consulta catastral hasta una venta en caja.</p>
+      </div>
+      <div class="training">
+        <h3>Formación</h3>
+        <p>Tecnicatura Superior en Desarrollo de Software</p>
+        <p class="subtle">Instituto Belgrano (IES 9-008) · En etapa final</p>
+      </div>
+    </section>
+    <section id="contacto" class="shell" aria-labelledby="contacto-titulo">
+      <div class="contact-panel">
+        <div>
+          <h2 id="contacto-titulo">Contacto</h2>
+          <p>Me interesan oportunidades junior en desarrollo de software.</p>
+        </div>
+        <div class="actions">
+          <a class="button primary" href="mailto:maximof503@gmail.com">Escribime</a>
+          <a class="button inverse" href="https://github.com/MaxiMOF503">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="shell footer">Máximo Fontana <a href="#inicio">Volver arriba</a></footer>
+</body>
+</html>
